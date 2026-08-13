@@ -1,5 +1,5 @@
 import os
-
+from app import app
 from flask import Flask, render_template, request, redirect, session
 from db import Base, engine, SessionLocal
 import models
